@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_ce69caa03fa54c2aaed93b87",
+    "createdAt": "2026-12-31T02:24:52.689Z",
+    "imageId": "skills",
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+    "query": "frame epoch stale geometry after resize",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 7,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "frame",
+              "phrase": false
+            },
+            {
+              "text": "epoch",
+              "phrase": false
+            },
+            {
+              "text": "stale",
+              "phrase": false
+            },
+            {
+              "text": "geometry",
+              "phrase": false
+            },
+            {
+              "text": "resize",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-bffa36ada027afbc1d5608697c954a3b5a6bffd7f1a20751e85219983282ea7e",
+      "hits": [
+        {
+          "objectId": "sha256-f2a6bc1b246c70ff1be4b2a57e198723439fa3fe93536d345df3a48b16d5202f",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-735a9c547d3dfcbae223b7b3af274e3f5d31354d29ad27dbd76efe8275143340"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-bffa36ada027afbc1d5608697c954a3b5a6bffd7f1a20751e85219983282ea7e",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-f2a6bc1b246c70ff1be4b2a57e198723439fa3fe93536d345df3a48b16d5202f",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-7892e73e18f0afef3d14f8ad06ceac8825f921b1fd219c8f85968b934e6a3969"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-f2a6bc1b246c70ff1be4b2a57e198723439fa3fe93536d345df3a48b16d5202f",
+        "start": 0,
+        "end": 842
+      }
+    ]
+  }
+}

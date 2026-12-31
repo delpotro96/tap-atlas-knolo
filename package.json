@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  },
+  "name": "tap-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test src/atlas.test.mjs",
+    "demo": "node src/demo.mjs",
+    "viewer": "node tools/make-view.mjs",
+    "proof": "python3 tools/proof.py --replay evidence"
+  },
+  "license": "Apache-2.0"
+}

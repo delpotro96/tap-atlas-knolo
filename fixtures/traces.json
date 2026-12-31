@@ -1,0 +1,17 @@
+{
+  "base":{"rect":[16,24,320,240],"board":[640,360],"grid":[4,3],"eventEpoch":11,"geometryEpoch":11,"fit":"center-contain","space":"css-client","transform":"axis-aligned","dpr":2,"backing":[640,480]},
+  "cases":[
+    {"name":"first visible tile","pointer":[20,55],"expected":["HIT",0,0],"expectedRule":"coordinates"},
+    {"name":"last tile below horizontal midpoint","pointer":[335.5,233.5],"expected":["HIT",3,2],"expectedRule":"coordinates"},
+    {"name":"exact interior column and row boundary","pointer":[96,114],"expected":["HIT",1,1],"expectedRule":"coordinates"},
+    {"name":"top gutter is not the first row","pointer":[96,53.5],"expected":["MISS"],"expectedRule":"bars"},
+    {"name":"bottom render edge is exclusive","pointer":[96,234],"expected":["MISS"],"expectedRule":"bars"},
+    {"name":"outside CSS canvas","pointer":[336,150],"expected":["MISS"],"expectedRule":"bars"},
+    {"name":"side gutters after landscape resize","rect":[9,10,500,180],"pointer":[30,95],"expected":["MISS"],"expectedRule":"bars"},
+    {"name":"frame mismatch after resize","eventEpoch":10,"pointer":[140,130],"expected":["ABSTAIN"],"expectedRule":"epoch"},
+    {"name":"no matching geometry epoch","geometryEpoch":null,"pointer":[100,120],"expected":["ABSTAIN"],"expectedRule":"epoch"},
+    {"name":"buffer pixel input without provenance","space":"device-pixels","pointer":[200,240],"expected":["ABSTAIN"],"expectedRule":"coordinates"},
+    {"name":"fractional zoom and shifted viewport","rect":[0.25,9.75,320,180],"pointer":[160.25,69.75],"dpr":1.25,"expected":["HIT",2,1],"expectedRule":"coordinates"},
+    {"name":"viewport scrolled, origin negative","rect":[-160,-90,320,180],"pointer":[0,0],"expected":["HIT",2,1],"expectedRule":"coordinates"}
+  ]
+}

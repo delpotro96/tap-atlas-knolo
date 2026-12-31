@@ -1,0 +1,20 @@
+{
+  "coordinates": {
+    "query": "CSS client coordinate grid logical tile",
+    "matchedRule": "Coordinate grid",
+    "objectId": "sha256-f059f72dedde2713c46fc7521f8f8741d0f949478ab598b33f1f035ec7ae9d8c",
+    "receiptId": "qr_6ebf151de3394af596f678d6"
+  },
+  "bars": {
+    "query": "empty gutter letterbox pillarbox missed tap",
+    "matchedRule": "Empty gutter",
+    "objectId": "sha256-b8ae55e3106899268b29ede9d0bca671afb4b0d0e540648b5806820a086a4828",
+    "receiptId": "qr_b9f26f88635745cd8a54bbd5"
+  },
+  "epoch": {
+    "query": "frame epoch stale geometry after resize",
+    "matchedRule": "Frame epoch",
+    "objectId": "sha256-f2a6bc1b246c70ff1be4b2a57e198723439fa3fe93536d345df3a48b16d5202f",
+    "receiptId": "qr_ce69caa03fa54c2aaed93b87"
+  }
+}

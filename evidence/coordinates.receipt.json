@@ -1,0 +1,116 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_6ebf151de3394af596f678d6",
+    "createdAt": "2026-12-31T02:24:51.192Z",
+    "imageId": "skills",
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+    "query": "CSS client coordinate grid logical tile",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 20,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "css",
+              "phrase": false
+            },
+            {
+              "text": "client",
+              "phrase": false
+            },
+            {
+              "text": "coordinate",
+              "phrase": false
+            },
+            {
+              "text": "grid",
+              "phrase": false
+            },
+            {
+              "text": "logical",
+              "phrase": false
+            },
+            {
+              "text": "tile",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-2b8903134bbe7a5c30b4ea00c03265a2323858add0b7a1a012a14cc0a3320b6c",
+      "hits": [
+        {
+          "objectId": "sha256-f059f72dedde2713c46fc7521f8f8741d0f949478ab598b33f1f035ec7ae9d8c",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-af9f4d8184f512aba244f89265641fc200cc815c93b4ca3dc6d604e4bfc13dbb"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-2b8903134bbe7a5c30b4ea00c03265a2323858add0b7a1a012a14cc0a3320b6c",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-f059f72dedde2713c46fc7521f8f8741d0f949478ab598b33f1f035ec7ae9d8c",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-d8b1afe16c00128752624d92dc301cbac0a85a56635a2920a11e647f2f139f65"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-f059f72dedde2713c46fc7521f8f8741d0f949478ab598b33f1f035ec7ae9d8c",
+        "start": 0,
+        "end": 1096
+      }
+    ]
+  }
+}

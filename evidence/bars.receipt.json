@@ -1,0 +1,116 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_b9f26f88635745cd8a54bbd5",
+    "createdAt": "2026-12-31T02:24:51.893Z",
+    "imageId": "skills",
+    "byteSha256": "be3b4c8d36f086ab3f0c78cd17a65e15c00a0bc7eab4ce7a26962fab5260bd34",
+    "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+    "query": "empty gutter letterbox pillarbox missed tap",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 18,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "empty",
+              "phrase": false
+            },
+            {
+              "text": "gutter",
+              "phrase": false
+            },
+            {
+              "text": "letterbox",
+              "phrase": false
+            },
+            {
+              "text": "pillarbox",
+              "phrase": false
+            },
+            {
+              "text": "missed",
+              "phrase": false
+            },
+            {
+              "text": "tap",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-319b873ad345dffd9a048e1d19283738455cb436e1e32922d8f96d6cc7265baa",
+      "hits": [
+        {
+          "objectId": "sha256-b8ae55e3106899268b29ede9d0bca671afb4b0d0e540648b5806820a086a4828",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-e397e349dc7dc8928d8d5c4adfa805cce97205f4a2cb07970459bb0efbdaaa68"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-9316e2d8112a3bb145395e2e8b1bed7dfc3bce8fa59c258f4a5163d24cc34f70",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-319b873ad345dffd9a048e1d19283738455cb436e1e32922d8f96d6cc7265baa",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-b8ae55e3106899268b29ede9d0bca671afb4b0d0e540648b5806820a086a4828",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-b69ed5a4fbbcc747180b43d8e372bb594102e21eec951b4ef7255fc3ad20dfeb"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-b8ae55e3106899268b29ede9d0bca671afb4b0d0e540648b5806820a086a4828",
+        "start": 0,
+        "end": 751
+      }
+    ]
+  }
+}
